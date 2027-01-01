@@ -1,0 +1,6 @@
+,RMSE (log scale),MAE ($),R^2 Score,5-Fold CV R^2 Mean
+Linear Regression,0.1279,15047.88,0.9123,0.8321
+Ridge (alpha=1.0),0.1249,15610.31,0.9164,0.8538
+Lasso (alpha=0.001),0.1372,16329.1,0.8991,0.865
+Random Forest (n=200),0.1444,17223.03,0.8882,0.866
+Gradient Boosting,0.1342,15882.09,0.9036,0.8886
